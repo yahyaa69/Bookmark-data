@@ -1,0 +1,19 @@
+{
+  "name": "bookmark-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server --watch db.json --port $PORT --host 0.0.0.0 --static ./",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Muhammad Yahya",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "json-serve": "^0.1.0",
+    "json-server": "^1.0.0-beta.6"
+  }
+}
